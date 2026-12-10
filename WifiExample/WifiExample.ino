@@ -2,8 +2,8 @@
 #include <WebSocketsClient.h>
 #include <Adafruit_NeoPixel.h>
 
-#define SSID "IOT"
-#define PASSWORD "INVENTARONELVAR"
+#define SSID "TU_RED_WIFI"
+#define PASSWORD "TU_CLAVE_WIFI"
 #define NUM_PIXELS 64
 #define PIN_TIRA 7
 

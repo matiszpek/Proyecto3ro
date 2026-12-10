@@ -66,7 +66,7 @@ void setup() {
   Serial.begin(115200);
   
   // Conectar a WiFi
-  WiFi.begin("IOT", "inventaronelVAR");
+  WiFi.begin("TU_RED_WIFI", "TU_CLAVE_WIFI");
   while (WiFi.status() != WL_CONNECTED) {
     delay(1000);
     Serial.println("Conectando a WiFi...");
